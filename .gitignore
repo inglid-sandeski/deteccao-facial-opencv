@@ -1,0 +1,12 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Imagens de teste e resultados locais
+*.jpg
+*.jpeg
+*.png
